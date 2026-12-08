@@ -66,6 +66,47 @@ background:rgba(212,176,112,.12);border:1px solid rgba(212,176,112,.3)}
 .step h4{margin:0 0 3px;font-size:14px;font-weight:700}
 .step p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
 
+/* ── 命理戒律 ── */
+.warn{--warn:#d98f6a;border-left:2px solid var(--warn);border-radius:0 12px 12px 0;
+  padding:13px 17px 12px;background:rgba(217,143,106,.055);border-top:1px solid var(--line);
+  border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pc-h{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.pc-no{font:700 11px/1 ui-monospace,monospace;color:var(--warn);letter-spacing:.06em}
+.pc-h h4{margin:0;font-size:14.5px;font-weight:700;flex:1;color:#f0e6de}
+.pc-tag{font-size:11px;color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);
+  border-radius:5px;padding:2px 7px;white-space:nowrap}
+.pc-why,.pc-act{margin:0;font-size:12.8px;line-height:1.72;color:var(--muted)}
+.pc-why b,.pc-act b{font-weight:700;font-size:11.5px;margin-right:8px;color:var(--faint)}
+.pc-act b{color:var(--warn)}
+.years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.yc{display:grid;grid-template-columns:88px 1fr;gap:12px;align-items:center;
+  border:1px solid var(--line);border-radius:11px;padding:12px 15px;background:rgba(255,255,255,.016)}
+.yc-yr{font:700 12.5px/1.2 ui-monospace,monospace;color:var(--gold)}
+.yc-body .yc-j{font-size:12px;color:var(--warn)}
+.yc-body p{margin:3px 0 0;font-size:12.6px;color:var(--muted);line-height:1.65}
+
+/* ── 速查台 ── */
+.qbar{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 12px}
+.qbar input{flex:1 1 260px;min-width:0;background:var(--panel);border:1px solid var(--line2);
+  border-radius:9px;color:var(--txt);font-size:14px;padding:10px 13px;outline:none}
+.qbar input:focus{border-color:var(--gold)}
+.qbar .qc{font-size:12.3px;padding:8px 12px;border:1px solid var(--line2);border-radius:8px;
+  background:transparent;color:var(--muted);cursor:pointer}
+.qbar .qc.on{border-color:var(--gold);color:var(--gold);background:rgba(212,176,112,.1)}
+.qstat{font-size:12px;color:var(--faint);margin:0 0 8px;font-variant-numeric:tabular-nums}
+.qtable{border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.qrow{display:grid;grid-template-columns:64px 200px 1fr;gap:12px;padding:10px 14px;
+  border-bottom:1px solid var(--line);align-items:start;font-size:12.8px}
+.qrow:last-child{border-bottom:none}
+.qrow.hd{background:rgba(255,255,255,.032);color:var(--faint);font-size:11.5px;
+  letter-spacing:.04em;font-weight:700}
+.qrow .kind{font-size:11px;color:var(--gold);border:1px solid rgba(212,176,112,.3);
+  border-radius:5px;padding:2px 6px;justify-self:start;white-space:nowrap}
+.qrow .qt{color:#e4e9f1;font-weight:700;line-height:1.55}
+.qrow .qd{color:var(--muted);line-height:1.65}
+.qrow mark{background:rgba(212,176,112,.22);color:var(--gold2,#f0d9a8);border-radius:2px;padding:0 2px}
+.qempty{padding:24px;text-align:center;color:var(--faint);font-size:13px}
+
 .foot{margin-top:66px;text-align:center;position:relative;padding-top:38px}
 .foot::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;
 background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 26%,rgba(212,176,112,.5) 50%,rgba(255,255,255,.12) 74%,transparent)}
@@ -77,10 +118,19 @@ background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 26%,rgba(212,
 .ph{grid-template-columns:38px 1fr;gap:11px}.ph-n{width:36px;height:36px;font-size:14px}
 .timeline::before{left:18px}
 .books li{grid-template-columns:1fr auto}.books li span{display:none}
+.years{grid-template-columns:1fr}
+.qrow{grid-template-columns:1fr;gap:4px}
+.qrow.hd{display:none}
+.qrow .qd{font-size:12.4px}
 }
 @media print{
 body{background:#fff;color:#101010}
-.chart,.ph,.step{background:#fff;border-color:#d8d8d8;break-inside:avoid}
+.chart,.ph,.step,.warn,.yc,.qrow{background:#fff;border-color:#d8d8d8;break-inside:avoid}
+.pc-h h4,.qrow .qt{color:#101010}
+.pc-why,.pc-act,.yc-body p,.qrow .qd{color:#333}
+.pc-tag,.yc-body .yc-j{color:#8a5a2f}
+.qbar{display:none}
+.qrow.hd{display:grid}
 .pill span{border-color:#ccc;color:#333}
 .chart p,.ph-aim,.ph-check,.books li,.extra,.step p{color:#333}
 .books li b,.step h4,.chart p b{color:#101010}
@@ -175,6 +225,84 @@ body{background:#fff;color:#101010}
   </article>
   </div>
 
+  <h2>命理戒律<span class="sub">八条常犯之错，随时自查</span></h2>
+  <div class="steps">
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒一</span><h4>莫等想明白再动</h4><span class="pc-tag">思虑过重</span></div>
+    <p class="pc-why"><b>何以须戒</b>印星偏重，思虑周全而行动迟滞；窗口常在反复权衡中关闭。</p>
+    <p class="pc-act"><b>当如此</b>先做五分钟再谈计划；用「做过一次」代替「想清楚」。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒二</span><h4>莫把讨论变成对错之争</h4><span class="pc-tag">刚直</span></div>
+    <p class="pc-why"><b>何以须戒</b>庚金坐禄，刚直认死理，容易赢了口舌、输了关系。</p>
+    <p class="pc-act"><b>当如此</b>开口前先问「这对事情有帮助吗」，无益则止。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒三</span><h4>莫单打独斗不立规矩</h4><span class="pc-tag">分利</span></div>
+    <p class="pc-why"><b>何以须戒</b>财透无根、比肩旺，能赚却易被分、守不住。</p>
+    <p class="pc-act"><b>当如此</b>合伙先写清权责与分账；丑话说在前，不是不信任。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒四</span><h4>莫话硬不留余地</h4><span class="pc-tag">表达</span></div>
+    <p class="pc-why"><b>何以须戒</b>金旺言直，亥水被冲，话说得对却未必接得住。</p>
+    <p class="pc-act"><b>当如此</b>开口前停一秒：先接情绪，再讲道理，最后才给结论。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒五</span><h4>莫把事默认往自己身上扛</h4><span class="pc-tag">关系</span></div>
+    <p class="pc-why"><b>何以须戒</b>妻宫申为比肩，配偶性子亦硬；习惯独扛易生隔阂。</p>
+    <p class="pc-act"><b>当如此</b>家务与决策明确分工，把「帮我」换成「这块归你」。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒六</span><h4>莫熬夜耗水</h4><span class="pc-tag">身体</span></div>
+    <p class="pc-why"><b>何以须戒</b>水为第一用神，睡眠与肾水是本命短板。</p>
+    <p class="pc-act"><b>当如此</b>二十三点前入睡，把睡眠当任务，不当弹性时间。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒七</span><h4>莫纵脾胃与呼吸道</h4><span class="pc-tag">身体</span></div>
+    <p class="pc-why"><b>何以须戒</b>土重偏燥、金旺，脾胃与呼吸道须留意。</p>
+    <p class="pc-act"><b>当如此</b>少生冷油腻，规律进食；换季早添衣，别硬扛。</p>
+  </article>
+  <article class="pc">
+    <div class="pc-h"><span class="pc-no">戒八</span><h4>莫让情绪替你做决定</h4><span class="pc-tag">情绪</span></div>
+    <p class="pc-why"><b>何以须戒</b>印重易内耗，情绪上来时判断会偏向防守。</p>
+    <p class="pc-act"><b>当如此</b>重大决定隔夜再定；每天留十五分钟无输入。</p>
+  </article>
+  </div>
+  <p class="chart" style="margin-top:10px;font-size:12.8px;color:var(--muted)"><b class="foot">趋吉参照：</b>方位取北、东；色用黑蓝、青绿，少大面积土黄；数取 1、6 与 3、8；贵人生肖牛、羊（神煞仅作辅助，不可依赖）。</p>
+
+  <h2>流年设防<span class="sub">庚午大运内，逐年留意</span></h2>
+  <div class="years">
+  <article class="yc">
+    <div class="yc-yr">2026 丙午</div>
+    <div class="yc-body"><span class="yc-j">火势最旺</span><p>宜定方向，不宜猛冲；把力气用在开局定向上。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2027 丁未</div>
+    <div class="yc-body"><span class="yc-j">火土并见</span><p>压力与机会同来，稳步推进，别被节奏带着走。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2028 戊申</div>
+    <div class="yc-body"><span class="yc-j">土金再重</span><p>忌神当令，宜收不宜扩；守住已有的成果。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2029 己酉</div>
+    <div class="yc-body"><span class="yc-j">土金续重</span><p>守成为主，少开新摊子，多补旧漏洞。</p></div>
+  </article>
+  </div>
+
+  <h2>速查台<span class="sub">整页内容，一处检索</span></h2>
+  <div class="qbar">
+    <input id="qs" type="search" placeholder="搜书、搜戒律、搜流年：如 拖延 / 分利 / 2027" autocomplete="off">
+    <button class="qc on" data-k="全部">全部</button>
+    <button class="qc" data-k="阶段">阶段</button>
+    <button class="qc" data-k="书单">书单</button>
+    <button class="qc" data-k="戒律">戒律</button>
+    <button class="qc" data-k="流年">流年</button>
+    <button class="qc" data-k="方法">方法</button>
+  </div>
+  <p class="qstat" id="qstat"></p>
+  <div class="qtable" id="qtbl"></div>
+
   <h2>研读方法<span class="sub">每章十分钟，重在能用</span></h2>
   <div class="steps">
     <div class="step"><span class="n"></span><div><h4>从痛点切入，不从首页通读</h4>
@@ -195,5 +323,57 @@ body{background:#fff;color:#101010}
   </div>
 
 </div>
+<script>
+(function(){
+  var ROWS = [["阶段", "① 行动", "行动（3 周）｜目标：印重思繁，易滞于筹划。本阶以行动破局，将意念转为实事。｜过关：连续两周执行「时间记账 → 日程排布 → 周度复盘」，留有可查记录。｜主读：如何戒掉严重拖延、高手如何做时间管理、如何做成一件事", "行动"], ["阶段", "② 表达", "表达（3 周）｜目标：金旺言直，亥水受冲。本阶打磨表达，令内在所思得以顺畅输出。｜过关：在一次真实沟通中运用模型，并能复盘所采步骤与实际成效。｜主读：把话说进心坎里、高情商沟通、故事力", "表达"], ["阶段", "③ 商业", "商业（3 周）｜目标：财星透而无根，比肩分利。本阶建立价值转化路径，使能力得以变现。｜过关：按问诊流程完成一次真实需求诊断，形成「主诉—诊断—处方」记录。｜主读：商业世界的运行规律、如何像医生一样洞察用户真实需求、如何成为销售高手", "商业"], ["阶段", "④ 思维", "思维（2 周）｜目标：庚金性刚，易执一端。本阶引入提问框架，训练问题的重新定义。｜过关：选取一项真实困扰，以六步追问完成问题重构。｜主读：结构化思考与表达、苏格拉底提问法", "思维"], ["阶段", "⑤ 学习", "学习（2 周）｜目标：食伤泄秀，宜以输出促输入。本阶提升吸收效率，降低后续学习成本。｜过关：以十二道工序研读一书，产出可讲授他人的一页笔记。｜主读：如何进行穿透式学习、学习力重塑", "学习"], ["阶段", "⑥ 底盘", "底盘（2 周）｜目标：印星本旺，无须从头奠基。本阶置于终章，用作认知校准与收束。｜过关：列出三项应止之内耗行为，各配一条替代方案。｜主读：清醒的减法、优势杠杆", "底盘"], ["书单", "《如何戒掉严重拖延》", "先启动，不待思虑周全｜①｜6 节｜属 行动 阶段", "行动"], ["书单", "《高手如何做时间管理》", "建立时间账，令日程可执行｜①｜11 节｜属 行动 阶段", "行动"], ["书单", "《如何做成一件事》", "贯通始末，做成一事｜①｜8 节｜属 行动 阶段", "行动"], ["书单", "《把话说进心坎里：15 个沟通心法，让每次开口都有效》", "十五个模型，落地于言谈｜②｜15 节｜属 表达 阶段", "表达"], ["书单", "《高情商沟通：30天成为让人愿意靠近的人》", "先安情绪，再论事情｜②｜9 节｜属 表达 阶段", "表达"], ["书单", "《故事力：让你的表达自带吸引力》", "使表达具象可感｜②｜35 节｜属 表达 阶段", "表达"], ["书单", "《商业世界的运行规律》", "先明价值流向｜③｜12 节｜属 商业 阶段", "商业"], ["书单", "《如何像医生一样洞察用户真实需求》", "主诉—分诊—诊断—处方｜③｜9 节｜属 商业 阶段", "商业"], ["书单", "《如何成为销售高手》", "十三阶段，段段有动作｜③｜13 节｜属 商业 阶段", "商业"], ["书单", "《结构化思考与表达》", "结论先行，三层支撑｜④｜13 节｜属 思维 阶段", "思维"], ["书单", "《苏格拉底提问法：用提问穿透表象，找到问题本质》", "六步追问，破执一端｜④｜9 节｜属 思维 阶段", "思维"], ["书单", "《如何进行穿透式学习》", "十二道工序，自眼及手｜⑤｜12 节｜属 学习 阶段", "学习"], ["书单", "《学习力重塑：基于认知科学的高效学习系统》", "贯通记忆、理解与应用｜⑤｜15 节｜属 学习 阶段", "学习"], ["书单", "《清醒的减法：给普通人的 10 个破局关键》", "删繁就简，止息内耗｜⑥｜10 节｜属 底盘 阶段", "底盘"], ["书单", "《优势杠杆：从平庸到不可替代的觉醒之路》", "拉长优势，校准自我｜⑥｜10 节｜属 底盘 阶段", "底盘"], ["戒律", "戒一 莫等想明白再动", "依据：印星偏重，思虑周全而行动迟滞；窗口常在反复权衡中关闭。　做法：先做五分钟再谈计划；用「做过一次」代替「想清楚」。", "思虑过重"], ["戒律", "戒二 莫把讨论变成对错之争", "依据：庚金坐禄，刚直认死理，容易赢了口舌、输了关系。　做法：开口前先问「这对事情有帮助吗」，无益则止。", "刚直"], ["戒律", "戒三 莫单打独斗不立规矩", "依据：财透无根、比肩旺，能赚却易被分、守不住。　做法：合伙先写清权责与分账；丑话说在前，不是不信任。", "分利"], ["戒律", "戒四 莫话硬不留余地", "依据：金旺言直，亥水被冲，话说得对却未必接得住。　做法：开口前停一秒：先接情绪，再讲道理，最后才给结论。", "表达"], ["戒律", "戒五 莫把事默认往自己身上扛", "依据：妻宫申为比肩，配偶性子亦硬；习惯独扛易生隔阂。　做法：家务与决策明确分工，把「帮我」换成「这块归你」。", "关系"], ["戒律", "戒六 莫熬夜耗水", "依据：水为第一用神，睡眠与肾水是本命短板。　做法：二十三点前入睡，把睡眠当任务，不当弹性时间。", "身体"], ["戒律", "戒七 莫纵脾胃与呼吸道", "依据：土重偏燥、金旺，脾胃与呼吸道须留意。　做法：少生冷油腻，规律进食；换季早添衣，别硬扛。", "身体"], ["戒律", "戒八 莫让情绪替你做决定", "依据：印重易内耗，情绪上来时判断会偏向防守。　做法：重大决定隔夜再定；每天留十五分钟无输入。", "情绪"], ["流年", "2026 丙午", "火势最旺｜宜定方向，不宜猛冲；把力气用在开局定向上。", "定方向"], ["流年", "2027 丁未", "火土并见｜压力与机会同来，稳步推进，别被节奏带着走。", "稳中求进"], ["流年", "2028 戊申", "土金再重｜忌神当令，宜收不宜扩；守住已有的成果。", "收敛"], ["流年", "2029 己酉", "土金续重｜守成为主，少开新摊子，多补旧漏洞。", "守成"], ["命局", "四柱与用忌", "己巳·甲戌·庚申·丁亥｜庚金偏旺｜用神水木火，忌土金｜方位取北、东；色用黑蓝、青绿，少大面积土黄；数取 1、6 与 3、8；贵人生肖牛、羊（神煞仅作辅助，不可依赖）。", "命局"], ["趋吉", "方位色数贵人", "方位取北、东；色用黑蓝、青绿，少大面积土黄；数取 1、6 与 3、8；贵人生肖牛、羊（神煞仅作辅助，不可依赖）。", "命局"], ["方法", "从痛点切入，不从首页通读", "先于索引中检索当下困扰，命中条目即为入口；书是工具，不必依页次通读。", "学习"], ["方法", "一章一页，三行笔记", "记录机制一句、行动一条、验证一条；三行难成，即表明尚未读透。", "学习"], ["方法", "当日即用，允许生涩", "择最小场景实践一次：一次拒绝、一次复盘，或一次追问；重在发生，不求熟练。", "学习"], ["方法", "每域精读三本，余者备查", "同域内容多有重叠：一本作主线精读，两本用以补缺，其余按目录检索即可。", "学习"], ["方法", "每周复盘二十分钟", "已用者标记，未用者注「待验证」；三月回望，真正改变你的不过十余条。", "学习"]];
+  var qs = document.getElementById("qs");
+  var tbl = document.getElementById("qtbl");
+  var stat = document.getElementById("qstat");
+  var kind = "全部";
+  function esc(x){
+    return String(x).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function mark(text, kw){
+    var t = esc(text);
+    if(!kw) return t;
+    var i = t.toLowerCase().indexOf(kw.toLowerCase());
+    if(i < 0) return t;
+    return t.slice(0,i) + "<mark>" + t.slice(i,i+kw.length) + "</mark>" + t.slice(i+kw.length);
+  }
+  function draw(){
+    var kw = (qs.value || "").trim();
+    var hits = ROWS.filter(function(r){
+      if(kind !== "全部" && r[0] !== kind) return false;
+      if(!kw) return true;
+      return (r[0]+r[1]+r[2]+r[3]).toLowerCase().indexOf(kw.toLowerCase()) >= 0;
+    });
+    stat.textContent = "命中 " + hits.length + " / " + ROWS.length + " 条" + (kw ? "　关键词：" + kw : "");
+    if(!hits.length){
+      tbl.innerHTML = '<div class="qempty">没有匹配的条目，换个词试试。</div>';
+      return;
+    }
+    var html = '<div class="qrow hd"><span>类别</span><span>条目</span><span>要点</span></div>';
+    hits.forEach(function(r){
+      html += '<div class="qrow"><span class="kind">' + mark(r[0],kw) + '</span>'
+           +  '<span class="qt">' + mark(r[1],kw) + '</span>'
+           +  '<span class="qd">' + mark(r[2],kw) + '</span></div>';
+    });
+    tbl.innerHTML = html;
+  }
+  var deb = null;
+  qs.addEventListener("input", function(){ clearTimeout(deb); deb = setTimeout(draw, 90); });
+  document.querySelectorAll(".qc").forEach(function(b){
+    b.addEventListener("click", function(){
+      kind = b.dataset.k;
+      document.querySelectorAll(".qc").forEach(function(x){ x.classList.remove("on"); });
+      b.classList.add("on");
+      draw();
+    });
+  });
+  draw();
+})();
+</script>
 </body>
 </html>
