@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>专属阅读顺序 · 终身认知进阶</title>
+<meta name="description" content="按个人命局定制的专属阅读顺序：行动→表达→商业→思维→学习→底盘。与通用学习路径完全独立。">
+<style>
+:root{--bg:#050507;--panel:#0b0d12;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
+--txt:#f4f6fa;--muted:#aeb7c6;--faint:#7c8595;--gold:#d4b070}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);color:var(--txt);
+font:15.5px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+text-rendering:optimizeLegibility;font-synthesis-weight:none;-webkit-text-size-adjust:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:54px 26px 90px}
+.en{font-size:11px;letter-spacing:.26em;color:var(--gold);margin:0 0 12px;text-transform:uppercase}
+h1{margin:0 0 10px;font-size:36px;line-height:1.2;font-weight:700;letter-spacing:-.6px}
+.lead{margin:0 0 8px;color:var(--muted);font-size:15px;max-width:760px}
+.lead b{color:var(--txt);font-weight:700}
+h2{margin:48px 0 16px;font-size:19px;font-weight:700;display:flex;align-items:center;gap:11px}
+h2::before{content:"";width:3px;height:17px;border-radius:2px;background:var(--gold)}
+h2 .sub{font-size:12.5px;font-weight:400;color:var(--faint)}
+
+.chart{border:1px solid var(--line);border-radius:14px;padding:18px 22px;background:rgba(255,255,255,.018)}
+.pill{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pill span{font:12px/1 ui-monospace,monospace;border:1px solid var(--line2);border-radius:6px;
+padding:6px 10px;color:var(--muted)}
+.pill span b{color:var(--gold);font-weight:700}
+.chart p{margin:6px 0;font-size:13.4px;color:var(--muted);line-height:1.8}
+.chart p b{color:var(--txt);font-weight:700}
+.verdict{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);
+font-size:14px;color:#dfe5ee;font-weight:700}
+
+.timeline{position:relative;margin-top:6px}
+.timeline::before{content:"";position:absolute;left:23px;top:16px;bottom:16px;width:1px;
+background:linear-gradient(180deg,rgba(212,176,112,.5),rgba(255,255,255,.08))}
+.ph{display:grid;grid-template-columns:48px 1fr;gap:18px;margin-bottom:14px;position:relative}
+.ph-n{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+font-size:17px;font-weight:700;color:var(--accent);background:var(--bg);
+border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);z-index:1}
+.ph-body{border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:0 13px 13px 0;
+padding:15px 19px 14px;background:rgba(255,255,255,.016)}
+.ph-h{display:flex;align-items:center;gap:11px;margin-bottom:7px}
+.ph-h h3{margin:0;font-size:17px;font-weight:700;color:var(--accent);flex:1}
+.ph-w{font-size:11.5px;color:var(--faint);border:1px solid var(--line2);border-radius:5px;padding:2px 8px}
+.ph-aim{margin:0 0 9px;font-size:13.4px;color:#cfd7e3}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.books li{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:baseline;
+font-size:13.2px;color:var(--muted)}
+.books li b{color:#e4e9f1;font-weight:700}
+.books li span{font-size:12px;color:var(--faint);text-align:right}
+.books li em{font:11px/1 ui-monospace,monospace;color:var(--accent);font-style:normal;white-space:nowrap}
+.books li.miss{color:#e08a8a;display:block}
+.extra{margin:9px 0 0;font-size:12.2px;color:var(--faint);line-height:1.7}
+.extra b{color:var(--muted);font-weight:700}
+.ph-check{margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.8px;color:var(--muted)}
+.ph-check b{color:var(--gold);font-weight:700;margin-right:8px}
+
+.steps{counter-reset:s;display:grid;gap:11px}
+.step{display:grid;grid-template-columns:32px 1fr;gap:13px;align-items:start;
+border:1px solid var(--line);border-radius:11px;padding:14px 17px;background:rgba(255,255,255,.016)}
+.step .n{counter-increment:s;width:27px;height:27px;border-radius:7px;display:flex;align-items:center;
+justify-content:center;font-size:12px;font-weight:700;color:var(--gold);
+background:rgba(212,176,112,.12);border:1px solid rgba(212,176,112,.3)}
+.step .n::before{content:counter(s)}
+.step h4{margin:0 0 3px;font-size:14px;font-weight:700}
+.step p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
+
+.foot{margin-top:66px;text-align:center;position:relative;padding-top:38px}
+.foot::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 26%,rgba(212,176,112,.5) 50%,rgba(255,255,255,.12) 74%,transparent)}
+.foot p{margin:0;font-size:18px;letter-spacing:.32em;color:#d8dde6}
+.foot small{display:block;margin-top:14px;font-size:11px;letter-spacing:.2em;color:var(--faint)}
+
+@media(max-width:720px){
+.wrap{padding:38px 15px 64px}h1{font-size:27px}h2{font-size:17px}
+.ph{grid-template-columns:38px 1fr;gap:11px}.ph-n{width:36px;height:36px;font-size:14px}
+.timeline::before{left:18px}
+.books li{grid-template-columns:1fr auto}.books li span{display:none}
+}
+@media print{
+body{background:#fff;color:#101010}
+.chart,.ph,.step{background:#fff;border-color:#d8d8d8;break-inside:avoid}
+.pill span{border-color:#ccc;color:#333}
+.chart p,.ph-aim,.ph-check,.books li,.extra,.step p{color:#333}
+.books li b,.step h4,.chart p b{color:#101010}
+.timeline::before{background:#ccc}
+.foot::before{background:#ccc}.foot p,.foot small{color:#101010}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="en">Personal Path · 专属定制</p>
+  <h1>按你的命局，重排阅读顺序</h1>
+  <p class="lead">这一份<b>只属于你</b>，与通用学习路径分开。六域顺序按用神补短板来排：<b>先做，再说，再换价值，最后回炉想</b>。15 周走完一轮。</p>
+
+  <h2>命局依据<span class="sub">顺序为什么倒过来</span></h2>
+  <div class="chart">
+    <div class="pill">
+      <span>四柱 <b>己巳 · 甲戌 · 庚申 · 丁亥</b></span>
+      <span>日主 <b>庚金</b></span>
+      <span>旺衰 <b>偏旺</b></span>
+      <span>用神 <b>水 · 木 · 火</b></span>
+      <span>忌神 <b>土 · 金</b></span>
+      <span>现行 <b>庚午运 2026–2035</b></span>
+    </div>
+    <p><b>你的盘不缺「想」。</b>印星（土）偏重、比劫（金）藏旺，最容易出现的情况是——道理都懂，却停在原地，想明白的时候窗口已经过去。</p>
+    <p>所以顺序和通用版相反：通用版先读底盘（先认清自己），你则把<b>行动、表达、商业</b>提到最前，让「做成的事」先发生；底盘放到最后做校准，而不是做起点。</p>
+    <p class="verdict">补短板，不补长板：先动起来 → 讲出去 → 换成价值 → 再回头把「想」练利。</p>
+  </div>
+
+  <h2>六阶段顺序<span class="sub">编号即阶段，照序打，不跳域</span></h2>
+  <div class="timeline">
+  <article class="ph" style="--accent:#e0a45e">
+    <div class="ph-n">①</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>行动</h3><span class="ph-w">3 周</span></div>
+      <p class="ph-aim">补「做」——印重想多、启动难，先把想法变成动作</p>
+      <ul class="books"><li><b>《如何戒掉严重拖延》</b><span>先跨过启动，别等想明白</span><em>6 节</em></li><li><b>《高手如何做时间管理》</b><span>把时间账记起来，排程落地</span><em>11 节</em></li><li><b>《如何做成一件事》</b><span>从启动到闭环，做成一件</span><em>8 节</em></li></ul>
+      <p class="extra"><b>本域补充</b>：目标破局 · 复盘力 · 高效能人士七个习惯》落地实操版 · 精力管理</p>
+      <p class="ph-check"><b>过关</b>连续两周按「记账 → 排程 → 复盘」跑完，每周复盘有据可查</p>
+    </div>
+  </article>
+  <article class="ph" style="--accent:#c88ee0">
+    <div class="ph-n">②</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>表达</h3><span class="ph-w">3 周</span></div>
+      <p class="ph-aim">补「说」——金旺话硬、亥水被冲，把内部的东西讲出去</p>
+      <ul class="books"><li><b>《把话说进心坎里：15 个沟通心法，让每次开口都有效》</b><span>15 个模型，话能落地</span><em>15 节</em></li><li><b>《高情商沟通：30天成为让人愿意靠近的人》</b><span>先接情绪，再谈事</span><em>9 节</em></li><li><b>《故事力：让你的表达自带吸引力》</b><span>让表达自带画面</span><em>35 节</em></li></ul>
+      <p class="extra"><b>本域补充</b>：做一个会聊天的人 · 如何培养闲聊和接话的能力 · 如何说话滴水不漏 · 如何锻炼强大气场 · 如何培养顿感力和屏蔽力</p>
+      <p class="ph-check"><b>过关</b>一次真实沟通用上模型，事后说得清用了哪几步</p>
+    </div>
+  </article>
+  <article class="ph" style="--accent:#d4b070">
+    <div class="ph-n">③</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>商业</h3><span class="ph-w">3 周</span></div>
+      <p class="ph-aim">补「换价值」——财透无根、比肩分利，学会把能力换成收入</p>
+      <ul class="books"><li><b>《商业世界的运行规律》</b><span>先懂钱从哪来</span><em>12 节</em></li><li><b>《如何像医生一样洞察用户真实需求》</b><span>主诉→分诊→诊断→处方</span><em>9 节</em></li><li><b>《如何成为销售高手》</b><span>十三个阶段，逐段有动作</span><em>13 节</em></li></ul>
+      
+      <p class="ph-check"><b>过关</b>按看诊流程完成一次真实需求诊断，写出主诉/诊断/处方</p>
+    </div>
+  </article>
+  <article class="ph" style="--accent:#6a9ee8">
+    <div class="ph-n">④</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>思维</h3><span class="ph-w">2 周</span></div>
+      <p class="ph-aim">防一根筋——庚金认死理，用提问把问题重新定义</p>
+      <ul class="books"><li><b>《结构化思考与表达》</b><span>结论先行，三层理由</span><em>13 节</em></li><li><b>《苏格拉底提问法：用提问穿透表象，找到问题本质》</b><span>六步追问，防一根筋</span><em>9 节</em></li></ul>
+      <p class="extra"><b>本域补充</b>：5W2H七问分析法 · 如何培养系统化思维 · 清晰力 · 问题终结者 · 如何把复杂的东西讲明白？ · 高手如何解决问题升级版</p>
+      <p class="ph-check"><b>过关</b>拿一个真实困扰，用六步追问写出问题重构</p>
+    </div>
+  </article>
+  <article class="ph" style="--accent:#7bc47f">
+    <div class="ph-n">⑤</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>学习</h3><span class="ph-w">2 周</span></div>
+      <p class="ph-aim">加速器——食伤泄秀，学会输出式学习，后域成本减半</p>
+      <ul class="books"><li><b>《如何进行穿透式学习》</b><span>十二道工序，眼睛到手</span><em>12 节</em></li><li><b>《学习力重塑：基于认知科学的高效学习系统》</b><span>记忆·理解·应用打通</span><em>15 节</em></li></ul>
+      <p class="extra"><b>本域补充</b>：如何快速成为陌生领域的专家 · 频繁的记录自己 真的会改命</p>
+      <p class="ph-check"><b>过关</b>用十二道工序读完一本，产出一页能讲给别人听的笔记</p>
+    </div>
+  </article>
+  <article class="ph" style="--accent:#5ec8c0">
+    <div class="ph-n">⑥</div>
+    <div class="ph-body">
+      <div class="ph-h"><h3>底盘</h3><span class="ph-w">2 周</span></div>
+      <p class="ph-aim">最后校准——印星本就重，底盘不做起点，只做回炉校准</p>
+      <ul class="books"><li><b>《清醒的减法：给普通人的 10 个破局关键》</b><span>做减法，去内耗</span><em>10 节</em></li><li><b>《优势杠杆：从平庸到不可替代的觉醒之路》</b><span>把长板拉长，校准自我</span><em>10 节</em></li></ul>
+      <p class="extra"><b>本域补充</b>：人是怎么变强的 · 认知主权 · 破局 · 突破路径依赖的认知操作系统 · 如何建立底层自信 · 如何投资自己 · 心智重塑 · 隐性操控 · 人生架构师 · 自我破局</p>
+      <p class="ph-check"><b>过关</b>写下三个要停止的内耗动作，并各给一条替代行为</p>
+    </div>
+  </article>
+  </div>
+
+  <h2>怎么读<span class="sub">每章不超过十分钟</span></h2>
+  <div class="steps">
+    <div class="step"><span class="n"></span><div><h4>从痛点进入，不从第一页读</h4>
+      <p>先在索引里搜当下的问题，命中的那几节才是入口。书是字典，不是剧本。</p></div></div>
+    <div class="step"><span class="n"></span><div><h4>一章一页，只写三行</h4>
+      <p>机制一句、动作一条、验证一条。三行写不出来，说明这章没读懂。</p></div></div>
+    <div class="step"><span class="n"></span><div><h4>当天用一次，允许用得笨</h4>
+      <p>找最小场景试一次：一次拒绝、一次复盘、一次追问。只求「发生过」。</p></div></div>
+    <div class="step"><span class="n"></span><div><h4>每域精读三本，其余当工具书</h4>
+      <p>同域内容重叠，一本主线读透，两本补缺口，剩下的按目录查。</p></div></div>
+    <div class="step"><span class="n"></span><div><h4>周日二十分钟算总账</h4>
+      <p>用过的打勾，没用的标「待验证」，三个月后你会看到真正改变你的只有十几条。</p></div></div>
+  </div>
+
+  <div class="foot">
+    <p>慢读 · 深知 · 笃行</p>
+    <small>为 问心 定制 · 问心</small>
+  </div>
+
+</div>
+</body>
+</html>
