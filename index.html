@@ -201,6 +201,13 @@ details.sec>summary::after{content:"展开";font-size:12px;color:var(--faint);
 details.sec[open]>summary::after{content:"收起"}
 details.sec[open]>summary h2{margin-bottom:16px}
 @media print{details.sec:not([open])>*{display:block !important}.foldbar{display:none}}
+
+/* ── 短处 → 书目指引 ── */
+.trait li .wref{margin:6px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;
+  font-size:12px;line-height:1.5;color:var(--faint);font-weight:400}
+.trait li .wref span{color:#8b95a6;letter-spacing:.02em}
+.trait li .wref a{color:var(--gold);text-decoration:none;border-bottom:1px dashed rgba(212,176,112,.35)}
+.trait li .wref a:hover{color:#f0d9a8;border-bottom-color:rgba(240,217,168,.7)}
 </style>
 </head>
 <body>
@@ -241,19 +248,19 @@ details.sec[open]>summary h2{margin-bottom:16px}
     </div>
     <div class="trait weak">
       <h3>短处<span>命局所限</span></h3>
-      <ul><li><b>思夺其时</b>土多埋金：思虑先于行动，反复验证以求周全，往往准备过度而启动延迟；论证刚圆，窗口已闭。<em>依据 · 印重埋金</em></li>
-<li><b>言不尽意</b>壬水藏申而亥被巳冲，土又克水。输出通道偏窄：讲得深而落不成句，口头多、成文少，听者难尽得其意。<em>依据 · 食伤受制</em></li>
-<li><b>财无根柢</b>甲木坐燥戌，亥中甲又被冲。进项靠机会而非结构：定价随情绪、账目不设界，易被人情与同辈分走。<em>依据 · 财透无根</em></li>
-<li><b>名分迟至</b>丁火坐亥为绝地，巳中丙火被冲。与资格、平台、署名缘分偏慢；不善借位，亦不耐层级管束。<em>依据 · 官星临绝</em></li>
-<li><b>内外牵掣</b>年支巳与时支亥隔位相冲。居所与事业地点易迁，长辈之意与自身方向常相拉扯，精力多耗于往返。<em>依据 · 巳亥相冲</em></li>
-<li><b>亲而有间</b>年支巳与日支申既合又刑。关系近则摩擦生，该断之事拖而不决，界限往往在最亲近处先破。<em>依据 · 巳申合刑</em></li></ul>
+      <ul><li><b>思夺其时</b>土多埋金：思虑先于行动，反复验证以求周全，往往准备过度而启动延迟；论证刚圆，窗口已闭。<em>依据 · 印重埋金</em><p class="wref"><span>对应读本</span><a href="#ph-1">《如何戒掉严重拖延》</a><a href="#ph-1">《高手如何做时间管理》</a><a href="#ph-1">《如何做成一件事》</a></p></li>
+<li><b>言不尽意</b>壬水藏申而亥被巳冲，土又克水。输出通道偏窄：讲得深而落不成句，口头多、成文少，听者难尽得其意。<em>依据 · 食伤受制</em><p class="wref"><span>对应读本</span><a href="#ph-2">《把话说进心坎里》</a><a href="#ph-2">《高情商沟通》</a><a href="#ph-2">《故事力》</a></p></li>
+<li><b>财无根柢</b>甲木坐燥戌，亥中甲又被冲。进项靠机会而非结构：定价随情绪、账目不设界，易被人情与同辈分走。<em>依据 · 财透无根</em><p class="wref"><span>对应读本</span><a href="#ph-3">《如何成为销售高手》</a><a href="#ph-3">《商业世界的运行规律》</a><a href="#ph-3">《如何像医生一样洞察用户真实需求》</a></p></li>
+<li><b>名分迟至</b>丁火坐亥为绝地，巳中丙火被冲。与资格、平台、署名缘分偏慢；不善借位，亦不耐层级管束。<em>依据 · 官星临绝</em><p class="wref"><span>对应读本</span><a href="#ph-6">《优势杠杆：从平庸到不可替代的觉醒之路》</a><a href="#ph-6">《认知主权：打破穷困因果链》</a></p></li>
+<li><b>内外牵掣</b>年支巳与时支亥隔位相冲。居所与事业地点易迁，长辈之意与自身方向常相拉扯，精力多耗于往返。<em>依据 · 巳亥相冲</em><p class="wref"><span>对应读本</span><a href="#ph-1">《精力管理：从疲惫到卓越的重生之路》</a><a href="#ph-6">《清醒的减法：给普通人的 10 个破局关键》</a></p></li>
+<li><b>亲而有间</b>年支巳与日支申既合又刑。关系近则摩擦生，该断之事拖而不决，界限往往在最亲近处先破。<em>依据 · 巳申合刑</em><p class="wref"><span>对应读本</span><a href="#ph-2">《如何培养顿感力和屏蔽力》</a><a href="#ph-6">《隐性操控：识别服从性测试与心理防御术》</a></p></li></ul>
     </div>
   </div>
 
   </details>
 <details class="sec"><summary><h2 id="phases">六阶进程<span class="sub">循序而进，不躐等、不越域</span></h2></summary>
   <div class="timeline">
-  <article class="ph" style="--accent:#e0a45e">
+  <article class="ph" id="ph-1" style="--accent:#e0a45e">
     <div class="ph-n">①</div>
     <div class="ph-body">
       <div class="ph-h"><h3>行动</h3><span class="ph-w">3 周</span></div>
@@ -264,7 +271,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
       <p class="ph-check"><b>过关</b>连续两周执行「时间记账 → 日程排布 → 周度复盘」，留有可查记录。</p>
     </div>
   </article>
-  <article class="ph" style="--accent:#c88ee0">
+  <article class="ph" id="ph-2" style="--accent:#c88ee0">
     <div class="ph-n">②</div>
     <div class="ph-body">
       <div class="ph-h"><h3>表达</h3><span class="ph-w">3 周</span></div>
@@ -275,7 +282,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
       <p class="ph-check"><b>过关</b>在一次真实沟通中运用模型，并能复盘所采步骤与实际成效。</p>
     </div>
   </article>
-  <article class="ph" style="--accent:#d4b070">
+  <article class="ph" id="ph-3" style="--accent:#d4b070">
     <div class="ph-n">③</div>
     <div class="ph-body">
       <div class="ph-h"><h3>商业</h3><span class="ph-w">3 周</span></div>
@@ -286,7 +293,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
       <p class="ph-check"><b>过关</b>按问诊流程完成一次真实需求诊断，形成「主诉—诊断—处方」记录。</p>
     </div>
   </article>
-  <article class="ph" style="--accent:#6a9ee8">
+  <article class="ph" id="ph-4" style="--accent:#6a9ee8">
     <div class="ph-n">④</div>
     <div class="ph-body">
       <div class="ph-h"><h3>思维</h3><span class="ph-w">2 周</span></div>
@@ -297,7 +304,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
       <p class="ph-check"><b>过关</b>选取一项真实困扰，以六步追问完成问题重构。</p>
     </div>
   </article>
-  <article class="ph" style="--accent:#7bc47f">
+  <article class="ph" id="ph-5" style="--accent:#7bc47f">
     <div class="ph-n">⑤</div>
     <div class="ph-body">
       <div class="ph-h"><h3>学习</h3><span class="ph-w">2 周</span></div>
@@ -308,7 +315,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
       <p class="ph-check"><b>过关</b>以十二道工序研读一书，产出可讲授他人的一页笔记。</p>
     </div>
   </article>
-  <article class="ph" style="--accent:#5ec8c0">
+  <article class="ph" id="ph-6" style="--accent:#5ec8c0">
     <div class="ph-n">⑥</div>
     <div class="ph-body">
       <div class="ph-h"><h3>底盘</h3><span class="ph-w">2 周</span></div>
