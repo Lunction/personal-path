@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>知己知势 · 循序致远 ｜ 专属阅读路径</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23050507%22%2F%3E%3Cpath%20d%3D%22M32%2010%20L54%2032%20L32%2054%20L10%2032%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23d4b070%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M22%2025%20H42%20M22%2032%20H42%20M22%2039%20H42%22%20stroke%3D%22%23d4b070%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23050507%22%2F%3E%3Cpath%20d%3D%22M32%2010%20L54%2032%20L32%2054%20L10%2032%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23d4b070%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M22%2025%20H42%20M22%2032%20H42%20M22%2039%20H42%22%20stroke%3D%22%23d4b070%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <meta name="description" content="按个人命局定制的专属阅读顺序：行动→表达→商业→思维→学习→底盘。与通用学习路径完全独立。">
 <style>
 :root{--bg:#050507;--panel:#0b0d12;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
@@ -219,13 +221,28 @@ details.sec[open]>summary h2{margin-bottom:16px}
   font-size:11px;color:var(--gold);background:rgba(212,176,112,.12);
   border:1px solid rgba(212,176,112,.28)}
 @media(max-width:720px){.books li .bf{font-size:12px;grid-column:1/-1}}
+
+/* ── 页头 logo / 悬浮回顶 ── */
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.brand .logo{width:52px;height:52px;flex:0 0 auto;border-radius:14px;
+  border:1px solid rgba(212,176,112,.28);box-shadow:0 0 22px rgba(212,176,112,.08)}
+.brand .en{margin-bottom:6px}
+.brand h1{margin:0}
+#toTop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;padding:0;
+  border:1px solid rgba(212,176,112,.32);border-radius:50%;background:rgba(5,5,7,.88);
+  cursor:pointer;z-index:99;opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s;
+  box-shadow:0 6px 22px rgba(0,0,0,.45)}
+#toTop.show{opacity:1;visibility:visible}
+#toTop .logo{width:100%;height:100%;border-radius:50%;display:block}
+#toTop:hover{border-color:var(--gold);box-shadow:0 6px 26px rgba(212,176,112,.22)}
+@media(max-width:720px){.brand .logo{width:44px;height:44px}#toTop{right:14px;bottom:14px;width:44px;height:44px}}
+@media print{#toTop{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <p class="en">Personalized Reading Path · 命局定制</p>
-  <h1>知己知势，循序致远</h1>
+  <div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#050507"/><path d="M32 10 L54 32 L32 54 L10 32 Z" fill="none" stroke="#d4b070" stroke-width="2.6"/><path d="M22 25 H42 M22 32 H42 M22 39 H42" stroke="#d4b070" stroke-width="2.6" stroke-linecap="round"/></svg><div><p class="en">Personalized Reading Path · 命局定制</p><h1>知己知势，循序致远</h1></div></div>
   <p class="lead">此编依命局而排，与通用路径各自成系。六域之序不循常轨，其据见下节「排序依据」。全编一轮 <span class="nw">15 周</span>：行动、表达、商业各三周，思维、学习、底盘各两周。</p>
 
   <p class="foldbar"><button id="expandAll" type="button">全部展开</button><button id="collapseAll" type="button">全部收起</button></p>
@@ -355,7 +372,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
   </div>
 
   </details>
-<details class="sec" open><summary><h2 id="rules">行止八戒<span class="sub">易犯之处，常自省察</span></h2></summary>
+<details class="sec" open><summary><h2 id="rules">行止六戒<span class="sub">易犯之处，常自省察</span></h2></summary>
   <div class="steps">
   <article class="pc">
     <div class="pc-h"><span class="pc-no">戒一</span><h4>莫等想明白再动</h4><span class="pc-tag">思虑过重</span></div>
@@ -383,17 +400,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <p class="pc-act"><b>该怎么做</b>家务与决策明确分工，将「帮我」改为「这块归你」。</p>
   </article>
   <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒六</span><h4>莫熬夜耗水</h4><span class="pc-tag">身体</span></div>
-    <p class="pc-why"><b>为什么</b>水为第一用神，睡眠与肾水为本命短板。</p>
-    <p class="pc-act"><b>该怎么做</b>二十三点前入睡，以睡眠为定务，不作弹性安排。</p>
-  </article>
-  <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒七</span><h4>莫纵脾胃与呼吸道</h4><span class="pc-tag">身体</span></div>
-    <p class="pc-why"><b>为什么</b>土重偏燥、金旺，脾胃与呼吸道须加留意。</p>
-    <p class="pc-act"><b>该怎么做</b>少生冷油腻，规律进食；换季早添衣，不待病而后治。</p>
-  </article>
-  <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒八</span><h4>莫让情绪替你做决定</h4><span class="pc-tag">情绪</span></div>
+    <div class="pc-h"><span class="pc-no">戒六</span><h4>莫让情绪替你做决定</h4><span class="pc-tag">情绪</span></div>
     <p class="pc-why"><b>为什么</b>印重则内耗，情绪一动，判断易偏于守势。</p>
     <p class="pc-act"><b>该怎么做</b>重大决定隔夜再定；每日留十五分钟无输入。</p>
   </article>
@@ -500,6 +507,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
   </div>
 
 </div>
+<button id="toTop" type="button" title="回到顶部" aria-label="回到顶部"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#050507"/><path d="M32 10 L54 32 L32 54 L10 32 Z" fill="none" stroke="#d4b070" stroke-width="2.6"/><path d="M22 25 H42 M22 32 H42 M22 39 H42" stroke="#d4b070" stroke-width="2.6" stroke-linecap="round"/></svg></button>
 <script>
 (function(){
   var secs = document.querySelectorAll("details.sec");
@@ -514,6 +522,10 @@ details.sec[open]>summary h2{margin-bottom:16px}
   }
   window.addEventListener("hashchange", openHash);
   openHash();
+  var tt = document.getElementById("toTop");
+  if(tt){ tt.addEventListener("click", function(){ window.scrollTo({top:0,behavior:"smooth"}); });
+    var onScroll=function(){ tt.classList.toggle("show", window.scrollY>320); };
+    window.addEventListener("scroll", onScroll, {passive:true}); onScroll(); }
 })();
 </script>
 </body>
