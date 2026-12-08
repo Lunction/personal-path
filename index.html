@@ -187,10 +187,9 @@ body{background:#fff;color:#101010}
 .foot::before{background:#ccc}.foot p,.foot small{color:#101010}
 }
 
-.nw{white-space:nowrap}
 /* ── 区块折叠 ── */
 .foldbar{display:flex;gap:8px;margin:18px 0 4px}
-.foldbar button{font:12.2px/1 inherit;color:var(--muted);background:transparent;
+.foldbar button{font-size:12.2px;color:var(--muted);background:transparent;
   border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
 .foldbar button:hover{color:var(--txt);border-color:var(--line2);background:rgba(255,255,255,.04)}
 details.sec{border-top:1px solid var(--line)}
@@ -209,7 +208,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
 
   <p class="en">Personalized Reading Path · 命局定制</p>
   <h1>知己知势，循序致远</h1>
-  <p class="lead">这份路径按你的命局单独排，和通用版各走各的。六个域的顺序不走常规，为什么这么排，就在下一节。一轮 <span class="nw">15 周</span>。</p>
+  <p class="lead">这份路径按你的命局单独排，和通用版各走各的。六个域的顺序不走常规，为什么这么排，就在下一节。一轮 15 周。</p>
 
   <p class="foldbar"><button id="expandAll" type="button">全部展开</button><button id="collapseAll" type="button">全部收起</button></p>
 
@@ -225,24 +224,27 @@ details.sec[open]>summary h2{margin-bottom:16px}
     </div>
     <p><b>你的命局，不缺思辨。</b>印星（土）偏重、比劫（金）藏旺，日主庚金偏旺——最易出现的阻滞是思虑周全而行动迟滞。待到想明白，时机往往已然错过。</p>
     <p>所以顺序和通用版相反：通用版一上来先读底盘，先把自己弄清楚；你的版本把<b>行动、表达、商业</b>放在最前，先让事情做成。底盘放到最后，用来校准，不当起点。</p>
-    <p>你现在的行当是奇门决策与传统文化咨询——偏印当令，正落在本命上。这行吃的是<b>断得准</b>与<b>坐得住</b>，不吃日更、不吃流量。所以顺序不改：先练断事落地，再练讲清，再练收钱。卡点在第二、三段，不在第一段。</p>
     <p class="verdict">补短板，不补长板 —— 先行动 · 后表达 · 再转化 · 终校准</p>
   </div>
 
   </details>
-<details class="sec" open><summary><h2 id="traits">长处与短板<span class="sub">三长三短，按你的职业校准</span></h2></summary>
+<details class="sec" open><summary><h2 id="traits">长处与短板<span class="sub">各五条，先把自己看明白</span></h2></summary>
   <div class="traits">
     <div class="trait good">
       <h3>长处<span>靠得住的本事</span></h3>
-      <ul><li><b>断得快、落得准</b>一眼定九宫、当场给取舍；别人还在权衡，你已经把结论摆上桌。<em>庚金坐禄</em></li>
-<li><b>钻得深、坐得住</b>术数这类偏门学问，多数人学三个月就烦，你能钻十年不腻。<em>印星四见</em></li>
-<li><b>借得到力</b>客源多从同辈与老客转介而来，不必靠投放买流量。<em>比劫藏根</em></li></ul>
+      <ul><li><b>做事有股狠劲</b>认准了就能干到底，不拖泥带水——这是你最靠得住的本钱。<em>庚金坐禄</em></li>
+<li><b>坐得住，学得进</b>能沉下心钻一门专业，不是心浮气躁的人。<em>印星深厚</em></li>
+<li><b>适合靠手艺吃饭</b>把东西做出来、讲出去，比闷头琢磨更适合你。<em>食伤泄秀</em></li>
+<li><b>位置会慢慢来</b>不是一上来就出头，这十年开始渐次成形。<em>官星逢时</em></li>
+<li><b>身边人不缺</b>同辈资源够用，懂得借力能把成果放大。<em>比劫藏根</em></li></ul>
     </div>
     <div class="trait weak">
       <h3>短板<span>该补的地方</span></h3>
-      <ul><li><b>讲不清、续不上</b>客户当场点头，回去仍不知道选哪个；一次咨询常拖成两小时，人累单薄。<em>食伤被冲</em></li>
-<li><b>定价软、易被分账</b>报完价自己先软，习惯用让利换体面；不写清价格与权责，钱就漏在同辈那里。<em>财透无根</em></li>
-<li><b>边界软、替客户扛</b>把客户的人生当自己的责任，替他决策、也替他背后果，最后纠纷也算你的。<em>印星过重</em></li></ul>
+      <ul><li><b>想太多，动太慢</b>常等想通透了才动手，等想通，机会已经过去。<em>印重反刍</em></li>
+<li><b>太较真，爱争对错</b>一句话容易变成一场争论，赢了道理，输了关系。<em>庚金性刚</em></li>
+<li><b>能赚，但难守</b>钱来得进也散得快，尤其要防被人分走。<em>财透无根</em></li>
+<li><b>睡眠和身体要当心</b>容易熬夜、上火，肠胃与呼吸道偏弱。<em>水弱火燥</em></li>
+<li><b>出头偏晚</b>位置来得慢，先立业，再谈名分。<em>官弱位晚</em></li></ul>
     </div>
   </div>
 
@@ -318,7 +320,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
   </div>
 
   </details>
-<details class="sec"><summary><h2 id="rules">要管住的九件事<span class="sub">最容易犯的错，常看看</span></h2></summary>
+<details class="sec"><summary><h2 id="rules">要管住的八件事<span class="sub">最容易犯的错，常看看</span></h2></summary>
   <div class="steps">
   <article class="pc">
     <div class="pc-h"><span class="pc-no">戒一</span><h4>莫等想明白再动</h4><span class="pc-tag">思虑过重</span></div>
@@ -331,9 +333,9 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <p class="pc-act"><b>该怎么做</b>开口前先问「这对事情有帮助吗」，无益则止。</p>
   </article>
   <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒三</span><h4>莫不立价就开口</h4><span class="pc-tag">收费</span></div>
-    <p class="pc-why"><b>为什么</b>财透无根、比劫成群：不把价钱和边界写在前面，就等着被分账、被朋友问、被免单。</p>
-    <p class="pc-act"><b>该怎么做</b>先报价、先收款，再起局断事；让利须留一句书面话。</p>
+    <div class="pc-h"><span class="pc-no">戒三</span><h4>莫单打独斗不立规矩</h4><span class="pc-tag">分利</span></div>
+    <p class="pc-why"><b>为什么</b>财透无根、比肩旺，能赚却易被分、守不住。</p>
+    <p class="pc-act"><b>该怎么做</b>合伙先写清权责与分账；丑话说在前，不是不信任。</p>
   </article>
   <article class="pc">
     <div class="pc-h"><span class="pc-no">戒四</span><h4>莫话硬不留余地</h4><span class="pc-tag">表达</span></div>
@@ -341,9 +343,9 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <p class="pc-act"><b>该怎么做</b>开口前停一秒：先接情绪，再讲道理，最后才给结论。</p>
   </article>
   <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒五</span><h4>莫替客户背决策</h4><span class="pc-tag">边界</span></div>
-    <p class="pc-why"><b>为什么</b>印重则共情过深，容易把别人的取舍扛成自己的责任。</p>
-    <p class="pc-act"><b>该怎么做</b>你出结论与时间窗，选择权交回客户，落纸为证。</p>
+    <div class="pc-h"><span class="pc-no">戒五</span><h4>莫把事默认往自己身上扛</h4><span class="pc-tag">关系</span></div>
+    <p class="pc-why"><b>为什么</b>妻宫申为比肩，配偶性子亦硬；习惯独扛易生隔阂。</p>
+    <p class="pc-act"><b>该怎么做</b>家务与决策明确分工，把「帮我」换成「这块归你」。</p>
   </article>
   <article class="pc">
     <div class="pc-h"><span class="pc-no">戒六</span><h4>莫熬夜耗水</h4><span class="pc-tag">身体</span></div>
@@ -356,12 +358,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <p class="pc-act"><b>该怎么做</b>少生冷油腻，规律进食；换季早添衣，别硬扛。</p>
   </article>
   <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒八</span><h4>莫把咨询做成陪聊</h4><span class="pc-tag">交付</span></div>
-    <p class="pc-why"><b>为什么</b>食伤弱则输出费力，一次讲太久，力气全耗在解释上，成交反而更慢。</p>
-    <p class="pc-act"><b>该怎么做</b>一次一页纸：一句结论、三条取舍、一个时间窗；超时即止。</p>
-  </article>
-  <article class="pc">
-    <div class="pc-h"><span class="pc-no">戒九</span><h4>莫让情绪替你做决定</h4><span class="pc-tag">情绪</span></div>
+    <div class="pc-h"><span class="pc-no">戒八</span><h4>莫让情绪替你做决定</h4><span class="pc-tag">情绪</span></div>
     <p class="pc-why"><b>为什么</b>印重易内耗，情绪上来时判断会偏向防守。</p>
     <p class="pc-act"><b>该怎么做</b>重大决定隔夜再定；每天留十五分钟无输入。</p>
   </article>
@@ -391,7 +388,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
   <div class="years">
   <article class="yc">
     <div class="yc-yr">2027 丁未</div>
-    <div class="yc-body"><span class="yc-j">全年主调 · 火土并见</span><p>忌神土当令、用神火透干：机会带着压力来。全年只做两件事——把该做成的事做出来，把不该扛的事放下去。不扩张、不赌大、不硬扛。官星透干，是争名分的一年——资质、平台、署名可谈；但未土为忌，不招人、不铺摊。</p></div>
+    <div class="yc-body"><span class="yc-j">全年主调 · 火土并见</span><p>忌神土当令、用神火透干：机会带着压力来。全年只做两件事——把该做成的事做出来，把不该扛的事放下去。不扩张、不赌大、不硬扛。</p></div>
   </article>
   </div>
   <h3 class="sub-h">每月提醒<span class="sub">一个月一条，照着看</span></h3>
@@ -448,7 +445,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
 
   </details>
 <details class="sec"><summary><h2 id="health">身体<span class="sub">五处会先出问题，看信号不看感觉</span></h2></summary>
-  <p class="chart" style="margin-top:0;font-size:13.2px;color:var(--muted)">总纲：<b>水是你的第一用神</b>，睡眠与肾水是本命短板；土重则脾胃运化慢，金旺则肺与皮肤燥，丁火临绝则心神不宁。<b>熬夜不是习惯问题，是每天砍一次用神。</b></p>
+  <p class="chart" style="margin-top:0;font-size:13.2px;color:var(--muted)">总纲：<b>水是第一用神</b>，睡眠与肾水是本命短板；土重则脾胃运化慢，金旺则肺与皮肤燥，丁火临绝则心神不宁。<b>熬夜不是习惯问题，是每天砍一次用神。</b></p>
   <div class="steps">
     <div class="step"><span class="n"></span><div><h4>肾与泌尿</h4>
       <p>水弱又被巳冲，这是第一短板。信号：夜尿、腰膝发软、晨起眼睑浮肿。做法：少冰饮生冷，不憋尿，睡前一小时不大量喝水，泡脚十五分钟。</p></div></div>
