@@ -82,11 +82,15 @@ background:rgba(212,176,112,.12);border:1px solid rgba(212,176,112,.3)}
 .trait li em{display:block;font-style:normal;font-size:12px;color:var(--faint);margin-top:3px;letter-spacing:.02em}
 
 /* ── 核心要法 ── */
-.core{margin:0 0 9px;padding:9px 11px;border-radius:8px;background:rgba(212,176,112,.055);
-  border:1px solid rgba(212,176,112,.14);display:flex;flex-wrap:wrap;gap:5px 9px;align-items:baseline}
-.core>b{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.04em;margin-right:2px}
-.core span{font-size:12px;color:#dce3ee;white-space:nowrap}
-.core span i{font-style:normal;color:var(--faint);font-size:11.4px;margin-left:5px}
+.core{margin:0 0 9px;padding:10px 12px;border-radius:8px;background:rgba(212,176,112,.055);
+  border:1px solid rgba(212,176,112,.14);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px 16px;align-items:start}
+.core>b{grid-column:1/-1;font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.04em;margin-bottom:1px}
+.core span{display:block;font-size:12px;line-height:1.6;color:#dce3ee}
+.core span i{display:block;font-style:normal;color:var(--faint);font-size:11.4px;margin-top:1px}
+.core span u{display:block;margin-top:2px;font-style:normal;text-decoration:none;
+  font-size:11.2px;line-height:1.5;color:var(--gold);opacity:.8;font-weight:400}
+@media(max-width:720px){.core{grid-template-columns:1fr;gap:10px}}
 
 /* ── 性格自省 ── */
 .selfcheck{display:grid;gap:12px}
@@ -178,6 +182,7 @@ body{background:#fff;color:#101010}
 .sc{background:#fff;border-color:#d8d8d8;break-inside:avoid}
 .sc-h h4,.sc li b{color:#101010}.sc li i{color:#2f6b45}
 .core>b{color:#8a6a2f}.core span{color:#222}.core span i{color:#555}
+.core span u{color:#8a6a2f;opacity:1}
 .pc-h h4,.qrow .qt{color:#101010}
 .pc-why,.pc-act,.yc-body p,.qrow .qd{color:#333}
 .pc-tag,.yc-body .yc-j{color:#8a5a2f}
@@ -265,10 +270,10 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="pill">
       <span>四柱 <b>己巳 · 甲戌 · 庚申 · 丁亥</b></span>
       <span>日主 <b>庚金</b></span>
-      <span>旺衰 <b>偏旺</b></span>
+      <span>旺衰 <b>最强 · 四得俱备</b></span>
       <span>用神 <b>水 · 木 · 火</b></span>
       <span>忌神 <b>土 · 金</b></span>
-      <span>现行 <b>庚午运 2026–2035</b></span>
+      <span>现行 <b>庚午运 2026–2036</b></span>
     </div>
     <p><b>此造思辨有余，起动不足。</b>印星（土）四见、比劫（金）藏旺，日主庚金坐禄而身强：所缺者非「想不通」，而是「已想通而不发」。思虑愈周，顾虑愈密，往往论证方成而窗口已闭。<span class="gloss">「不缺思辨」即此意——不在于贬其识见，而在于指明阻滞所在。</span></p>
     <p>常法以底盘开篇，先求自我厘清，再论作为；此编反之：<b>行动、表达、商业</b>三域居前，以事立身，以果证心，不以思虑代行履。底盘殿后，用为校准之尺，不作起步之门。</p>
@@ -321,7 +326,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>行动</h3><span class="ph-w">3 周</span></div>
       <p class="ph-aim">印星偏重，思虑易滞于筹划。本阶以行破滞，将意念转为实事。</p>
-      <div class="core"><b>核心要法</b><span>五秒启动<i>念头既起，五秒内动手，以避犹疑。</i></span><span>两分钟拆解<i>大任务切至两分钟可完成的下一步。</i></span><span>时间记账<i>连续三日记录时间去向，先察漏洞，再议管理。</i></span><span>要事优先<i>四象限定位，先吞要事，勿困于紧急琐务。</i></span><span>精力为基<i>睡眠、血糖与节律，先于意志力。</i></span><span>周度结算<i>每周留一小时复盘，校准而非重来。</i></span></div>
+      <div class="core"><b>核心要法</b><span>五秒启动<i>念头既起，五秒内动手，以避犹疑。</i><u>破印重埋金之滞</u></span><span>两分钟拆解<i>大任务切至两分钟可完成的下一步。</i><u>化整为零，减印重之畏</u></span><span>时间记账<i>连续三日记录时间去向，先察漏洞，再议管理。</i><u>财透无根，先见其漏</u></span><span>要事优先<i>四象限定位，先吞要事，勿困于紧急琐务。</i><u>官弱不受管，自主排序</u></span><span>精力为基<i>睡眠、血糖与节律，先于意志力。</i><u>水为用神，睡即补水</u></span><span>周度结算<i>每周留一小时复盘，校准而非重来。</i><u>巳亥相冲，定期校准</u></span></div>
       <ul class="books"><li><b>《如何戒掉严重拖延》</b><span>先启动，不待思虑周全</span><em>6 节</em><p class="bf"><span class="k">必掌握</span>附 5秒微启动锚点法　<span class="k">先读</span>第1章 拖延不是懒，是脑子在报警</p></li><li><b>《高手如何做时间管理》</b><span>建立时间账，令日程可执行</span><em>11 节</em><p class="bf"><span class="k">必掌握</span>第9章 别等状态好：专治不想干怕做…　<span class="k">先读</span>第7章 别当老好人：练就不伤和气拒绝</p></li><li><b>《如何做成一件事》</b><span>贯通始末，做成一事</span><em>8 节</em><p class="bf"><span class="k">必掌握</span>第7章 28天特训营　<span class="k">先读</span>第1章 为什么总在开始前就放弃</p></li></ul>
       <p class="extra"><b>同域还有</b>：《目标破局：用SMART重构行动力》 · 《复盘力：顶级高手的复盘思维》 · 《高效能人士七个习惯》落地实操版 · 《精力管理：从疲惫到卓越的重生之路》</p>
       <p class="ph-check"><b>过关</b>连续两周完成「时间记账—日程排布—周度复盘」闭环，留存可核记录。</p>
@@ -332,7 +337,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>表达</h3><span class="ph-w">3 周</span></div>
       <p class="ph-aim">金旺言直，亥水受冲；本阶打磨表达通道，使内在所思得以顺畅输出。</p>
-      <div class="core"><b>核心要法</b><span>三秒回应<i>开口前停三息，先听后应。</i></span><span>复述式倾听<i>以「我听到你说……」确认，不急于辩解。</i></span><span>非暴力四步<i>事实、感受、需要、请求，依次陈述。</i></span><span>边界拒绝<i>缓冲、拒绝、替代，三者俱备而不伤和。</i></span><span>故事三式<i>三分钟框架、努力人、意外人，随境取用。</i></span><span>受众地图<i>先辨对方关注所在，再择言辞。</i></span></div>
+      <div class="core"><b>核心要法</b><span>三秒回应<i>开口前停三息，先听后应。</i><u>庚金决断疾，缓而后应</u></span><span>复述式倾听<i>以「我听到你说……」确认，不急于辩解。</i><u>食伤受制，先承后发</u></span><span>非暴力四步<i>事实、感受、需要、请求，依次陈述。</i><u>印重越界，先立界限</u></span><span>边界拒绝<i>缓冲、拒绝、替代，三者俱备而不伤和。</i><u>甲己合而让利，先拒后议</u></span><span>故事三式<i>三分钟框架、努力人、意外人，随境取用。</i><u>食伤弱，借框架代临场</u></span><span>受众地图<i>先辨对方关注所在，再择言辞。</i><u>庚金执一，先辨对方</u></span></div>
       <ul class="books"><li><b>《把话说进心坎里：15 个沟通心法，让每次开口都有效》</b><span>十五个模型，落地于言谈</span><em>15 节</em><p class="bf"><span class="k">必掌握</span>第9章 边界设定公式：温柔而坚定地…　<span class="k">先读</span>第3章 积极倾听模型：听懂比说对更…</p></li><li><b>《高情商沟通：30天成为让人愿意靠近的人》</b><span>先安情绪，再论事情</span><em>9 节</em><p class="bf"><span class="k">必掌握</span>第3章 3秒回应公式　<span class="k">先读</span>第6章 如何优雅地说不</p></li><li><b>《故事力：让你的表达自带吸引力》</b><span>使表达具象可感</span><em>35 节</em><p class="bf"><span class="k">必掌握</span>1.4 一个万能公式：三分钟讲完整…　<span class="k">先读</span>6.2 开门见山式：回答→背景→冲…</p></li></ul>
       <p class="extra"><b>同域还有</b>：《做一个会聊天的人》 · 《如何培养闲聊和接话的能力》 · 《如何说话滴水不漏》 · 《如何锻炼强大气场》 · 《如何培养顿感力和屏蔽力》</p>
       <p class="ph-check"><b>过关</b>在一次真实沟通中运用模型，并记录所采步骤与实际成效。</p>
@@ -343,7 +348,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>商业</h3><span class="ph-w">3 周</span></div>
       <p class="ph-aim">财星透而无根，比肩分利；本阶建立价值转化路径，使能力得以变现。</p>
-      <div class="core"><b>核心要法</b><span>价值优先<i>以解决问题替代出售时间。</i></span><span>问诊四阶<i>主诉、分诊、诊断、处方，不跳步。</i></span><span>价值压测<i>以最小成本验证需求真伪。</i></span><span>信任资产<i>信任为最贵重之资产，须持续存取。</i></span><span>成交闭环<i>破冰、呈现、释疑、成交、维护，全程有法。</i></span></div>
+      <div class="core"><b>核心要法</b><span>价值优先<i>以解决问题替代出售时间。</i><u>财无根柢，先立价值</u></span><span>问诊四阶<i>主诉、分诊、诊断、处方，不跳步。</i><u>印重善察，转为流程</u></span><span>价值压测<i>以最小成本验证需求真伪。</i><u>比劫分利，先以小试</u></span><span>信任资产<i>信任为最贵重之资产，须持续存取。</i><u>甲己合，以信代让</u></span><span>成交闭环<i>破冰、呈现、释疑、成交、维护，全程有法。</i><u>财透无根，闭环锁财</u></span></div>
       <ul class="books"><li><b>《商业世界的运行规律》</b><span>先明价值流向</span><em>12 节</em><p class="bf"><span class="k">必掌握</span>第9章 高利润来自不对称　<span class="k">先读</span>第8章 信任：最值钱的资产</p></li><li><b>《如何像医生一样洞察用户真实需求》</b><span>主诉—分诊—诊断—处方</span><em>9 节</em><p class="bf"><span class="k">必掌握</span>第6章 开具处方与疗效追踪　<span class="k">先读</span>第2章 提问的艺术：不引发防御地采…</p></li><li><b>《如何成为销售高手》</b><span>十三阶段，段段有动作</span><em>13 节</em><p class="bf"><span class="k">必掌握</span>第6章 谈判策略　<span class="k">先读</span>第8章 成交技巧</p></li></ul>
       
       <p class="ph-check"><b>过关</b>按问诊流程完成一次真实需求诊断，形成「主诉—诊断—处方」记录。</p>
@@ -354,7 +359,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>思维</h3><span class="ph-w">2 周</span></div>
       <p class="ph-aim">庚金性刚，易执一端；本阶引入提问框架，训练问题之重新界定。</p>
-      <div class="core"><b>核心要法</b><span>结论先行<i>先立结论，再陈三层支撑。</i></span><span>不重不漏<i>归类分组，以 MECE 自检。</i></span><span>六步追问<i>澄清、检视假设、寻证、换视角、推演、反思问题。</i></span><span>重构真问题<i>将模糊抱怨，译为可解之题。</i></span></div>
+      <div class="core"><b>核心要法</b><span>结论先行<i>先立结论，再陈三层支撑。</i><u>庚金善断，先出结论</u></span><span>不重不漏<i>归类分组，以 MECE 自检。</i><u>印重易繁，MECE 收敛</u></span><span>六步追问<i>澄清、检视假设、寻证、换视角、推演、反思问题。</i><u>庚金执理，破其一端</u></span><span>重构真问题<i>将模糊抱怨，译为可解之题。</i><u>化模糊抱怨为可解之题</u></span></div>
       <ul class="books"><li><b>《结构化思考与表达》</b><span>结论先行，三层支撑</span><em>13 节</em><p class="bf"><span class="k">必掌握</span>第4章 结论先行·以上统下　<span class="k">先读</span>第3章 重点萃取·一刀切法</p></li><li><b>《苏格拉底提问法：用提问穿透表象，找到问题本质》</b><span>六步追问，破执一端</span><em>9 节</em><p class="bf"><span class="k">必掌握</span>第三章：第二步：检视你的假设——找…　<span class="k">先读</span>第二章：第一步：澄清你的问题——把…</p></li></ul>
       <p class="extra"><b>同域还有</b>：《5W2H七问分析法：从混乱到清晰的思维操作系统》 · 《如何培养系统化思维》 · 《清晰力：想清楚、说明白、做到位》 · 《问题终结者：像高手一样系统解决问题实战手册》 · 《如何把复杂的东西讲明白？》 · 《高手如何解决问题升级版：解决力＝四维相乘》</p>
       <p class="ph-check"><b>过关</b>选取一项真实困扰，以六步追问完成问题重构。</p>
@@ -365,7 +370,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>学习</h3><span class="ph-w">2 周</span></div>
       <p class="ph-aim">食伤宜泄，当以输出促输入；本阶提升吸收效率，降低后续学习成本。</p>
-      <div class="core"><b>核心要法</b><span>带钩输入<i>挟问题而学，不漫读。</i></span><span>白话翻译<i>以己言复述，费曼自检。</i></span><span>知识缝合<i>新旧相连，织为结构。</i></span><span>最小闭环<i>先跑通最简版本，再求完备。</i></span><span>输出迁移<i>以讲授与迁移，验证内化。</i></span></div>
+      <div class="core"><b>核心要法</b><span>带钩输入<i>挟问题而学，不漫读。</i><u>印旺易泛，先立问题</u></span><span>白话翻译<i>以己言复述，费曼自检。</i><u>食伤弱，以讲代记</u></span><span>知识缝合<i>新旧相连，织为结构。</i><u>印重善纳，须织成网</u></span><span>最小闭环<i>先跑通最简版本，再求完备。</i><u>破无限准备之弊</u></span><span>输出迁移<i>以讲授与迁移，验证内化。</i><u>食伤泄秀，以出促入</u></span></div>
       <ul class="books"><li><b>《如何进行穿透式学习》</b><span>十二道工序，自眼及手</span><em>12 节</em><p class="bf"><span class="k">必掌握</span>第1章 假性勤奋　<span class="k">先读</span>第5章 白话翻译</p></li><li><b>《学习力重塑：基于认知科学的高效学习系统》</b><span>贯通记忆、理解与应用</span><em>15 节</em><p class="bf"><span class="k">必掌握</span>第5章 输出与巩固阶段　<span class="k">先读</span>第11章 应用迁移工具（3个）</p></li></ul>
       <p class="extra"><b>同域还有</b>：《如何快速成为陌生领域的专家》 · 《频繁的记录自己 真的会改命》</p>
       <p class="ph-check"><b>过关</b>以十二道工序研读一书，产出可讲授他人的一页笔记。</p>
@@ -376,7 +381,7 @@ details.sec[open]>summary h2{margin-bottom:16px}
     <div class="ph-body">
       <div class="ph-h"><h3>底盘</h3><span class="ph-w">2 周</span></div>
       <p class="ph-aim">印星本旺，无须从头奠基；本阶置于终章，用作认知校准与收束。</p>
-      <div class="core"><b>核心要法</b><span>目标收敛<i>同期只守一至二事。</i></span><span>由输入转输出<i>以输出倒逼输入，止无目的之览。</i></span><span>信息节食<i>减噪声，决策反而更准。</i></span><span>天赋定位<i>内视加他者镜像，锁定优势原码。</i></span><span>主动舍弃<i>砍去伪机会，护城河自生。</i></span></div>
+      <div class="core"><b>核心要法</b><span>目标收敛<i>同期只守一至二事。</i><u>官弱不铺摊</u></span><span>由输入转输出<i>以输出倒逼输入，止无目的之览。</i><u>印过旺，止其纳</u></span><span>信息节食<i>减噪声，决策反而更准。</i><u>土金为忌，减其噪声</u></span><span>天赋定位<i>内视加他者镜像，锁定优势原码。</i><u>庚金坐禄，认己之长</u></span><span>主动舍弃<i>砍去伪机会，护城河自生。</i><u>巳亥相冲，舍其两端</u></span></div>
       <ul class="books"><li><b>《清醒的减法：给普通人的 10 个破局关键》</b><span>删繁就简，止息内耗</span><em>10 节</em><p class="bf"><span class="k">必掌握</span>第4章 停止输入，开始输出　<span class="k">先读</span>第8章 管理精力，别管理时间</p></li><li><b>《优势杠杆：从平庸到不可替代的觉醒之路》</b><span>拉长优势，校准自我</span><em>10 节</em><p class="bf"><span class="k">必掌握</span>第5章 路径：优势变现公式　<span class="k">先读</span>第9章 身份重塑：从做事到成为</p></li><li><b>《把自己养好》</b><span>止血固本，先止内耗再养身</span><em>10 节</em><p class="bf"><span class="k">必掌握</span>第7章 关系剪枝：别处处讨好，先让…　<span class="k">先读</span>第1章 能量止损：没干什么却很累，…</p></li></ul>
       <p class="extra"><b>同域还有</b>：《人是怎么变强的》 · 《认知主权：打破穷困因果链》 · 《破局：普通人系统性成长与突围指南》 · 《突破路径依赖的认知操作系统》 · 《如何建立底层自信》 · 《如何投资自己》 · 《心智重塑：用21个模型重建你的思维操作系统》 · 《隐性操控：识别服从性测试与心理防御术》 · 《人生架构师：用三层系统搭建你的终身成长引擎》 · 《自我破局：用SWOT重构你的成长地图》</p>
       <p class="ph-check"><b>过关</b>列出三项应止之内耗行为，各配一条替代方案。</p>
@@ -454,7 +459,27 @@ details.sec[open]>summary h2{margin-bottom:16px}
   <div class="years">
   <article class="yc">
     <div class="yc-yr">2027 丁未</div>
-    <div class="yc-body"><span class="yc-j">全年主调 · 火土并见</span><p>忌神土当令、用神火透：机与压并至。全年守两事——当行者成之，不当扛者去之。不扩张、不赌大、不硬扛。</p></div>
+    <div class="yc-body"><span class="yc-j">官透机至 · 未土为忌</span><p>忌神土当令、用神火透：机与压并至。官星透干，是争名分之年——资质、平台、署名可谈；未土为忌，不招人、不铺摊。全年守两事——当行者成之，不当扛者去之。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2028 戊申</div>
+    <div class="yc-body"><span class="yc-j">印比并至 · 破财之年</span><p>戊土偏印透、申金比肩复临，印比成群。最易破财与同辈摩擦：不合伙、不作保、不借贷；守老客、守现金流。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2029 己酉</div>
+    <div class="yc-body"><span class="yc-j">印重比旺 · 忌神当值</span><p>己土正印加酉金刃，忌神最重之年。只守不攻：不启新局、不扩人手，把力气放在打磨既有交付。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2030 庚戌</div>
+    <div class="yc-body"><span class="yc-j">比肩叠印 · 戌土再来</span><p>庚金比肩透、戌土偏印复见，与月令戌土叠。防分利与承诺过重：合作先明权责，钱与名分皆落纸。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2031 辛亥</div>
+    <div class="yc-body"><span class="yc-j">亥水通关 · 转好之年</span><p>亥水用神到位，与年支巳成冲而通关，滞气始散。可重启搁置之事，宜出行、宜开讲、宜结新缘。</p></div>
+  </article>
+  <article class="yc">
+    <div class="yc-yr">2032 壬子</div>
+    <div class="yc-body"><span class="yc-j">食神当令 · 发力之年</span><p>壬水食神透、子水助之，输出通道最畅。作品、课程、咨询成体系者，此年最宜推出；忌再作准备。</p></div>
   </article>
   </div>
   <h3 class="sub-h">每月提醒<span class="sub">一个月一条，照着看</span></h3>
