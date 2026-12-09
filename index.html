@@ -24,9 +24,11 @@ h2::before{content:"";width:3px;height:17px;border-radius:2px;background:var(--g
 h2 .sub{font-size:12.5px;font-weight:400;color:var(--faint)}
 
 .chart{border:1px solid var(--line);border-radius:14px;padding:18px 22px;background:rgba(255,255,255,.018)}
-.pill{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.pill span{font:12px/1 ui-monospace,monospace;border:1px solid var(--line2);border-radius:6px;
-padding:6px 10px;color:var(--muted)}
+.pill{display:flex;flex-wrap:nowrap;gap:5px;margin-bottom:14px;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pill::-webkit-scrollbar{display:none}
+.pill span{flex:0 0 auto;font:11.6px/1 ui-monospace,monospace;border:1px solid var(--line2);border-radius:6px;
+padding:5px 8px;color:var(--muted);white-space:nowrap}
 .pill span b{color:var(--gold);font-weight:700}
 .chart p{margin:6px 0;font-size:13.4px;color:var(--muted);line-height:1.8}
 .chart p b{color:var(--txt);font-weight:700}
@@ -240,7 +242,8 @@ details.sec[open]>summary h2{margin-bottom:16px}
 #toTop.show{opacity:1;visibility:visible}
 #toTop .logo{width:100%;height:100%;border-radius:50%;display:block}
 #toTop:hover{border-color:var(--gold);box-shadow:0 6px 26px rgba(212,176,112,.22)}
-@media(max-width:720px){.brand .logo{width:44px;height:44px}#toTop{right:14px;bottom:14px;width:44px;height:44px}}
+@media(max-width:720px){.pill{flex-wrap:wrap;overflow:visible;gap:6px}
+.brand .logo{width:44px;height:44px}#toTop{right:14px;bottom:14px;width:44px;height:44px}}
 @media print{#toTop{display:none}}
 
 /* ── 人性条目（尼采 / 纳瓦尔 / NLP）── */
